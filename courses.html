@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses | Daffodil University</title>
+  <meta name="description" content="Search and filter Daffodil University courses by level and study area.">
+  <meta name="theme-color" content="#0b1f3c">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="Daffodil University home">
+        <img src="images/logo.svg" width="38" height="38" alt="">
+        <span>Daffodil University</span>
+      </a>
+      <div class="header-tools">
+        <button class="icon-btn" id="text-smaller" type="button" aria-label="Decrease text size">A&minus;</button>
+        <button class="icon-btn" id="text-bigger" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html" aria-current="page">Courses</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="support.html">Student Support</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="container"><h1>Find your course</h1><p>Search by keyword, or narrow the list by level and study area.</p></div></section>
+    <section class="section" aria-labelledby="finder-title">
+      <div class="container">
+        <h2 id="finder-title" class="visually-hidden">Course finder</h2>
+        <form class="filters" role="search" aria-label="Course finder" onsubmit="return false">
+          <div class="field"><label for="course-search">Search courses</label>
+            <input type="search" id="course-search" placeholder="e.g. data, nursing, design" autocomplete="off"></div>
+          <div class="field"><label for="course-level">Level</label>
+            <select id="course-level"><option value="all">All levels</option><option>Diploma</option><option>Undergraduate</option><option>Postgraduate</option></select></div>
+          <div class="field"><label for="course-area">Study area</label>
+            <select id="course-area"><option value="all">All areas</option><option>Technology</option><option>Business</option><option>Health</option><option>Creative Arts</option><option>Education</option></select></div>
+        </form>
+        <button class="btn dark" type="button" id="course-reset">Reset filters</button>
+        <p class="results-count" id="course-count" role="status" aria-live="polite" style="margin-top:1rem"></p>
+        <ul class="grid cols-2" id="course-list" style="list-style:none;padding:0;margin:0"></ul>
+        <noscript><p class="notice" Please <a href="contact.html">contact us</a> for a course guide.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid cols-3">
+      <div>
+        <h2>Daffodil University</h2>
+        <p>1 Redfern Road, Daffodil NSW 2000<br>Phone: 1800 555 010<br>
+        <a href="mailto:info@Daffodil.example">info@Daffodil.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="courses.html">Find a course</a></li>
+          <li><a href="events.html">What's on</a></li>
+          <li><a href="support.html#faq">Frequently asked questions</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Accessibility</h2>
+        <p>This site supports keyboard navigation, screen readers, adjustable text size and a dark theme. Tell us about any barrier via the <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Daffodil University.</p>
+    </div>
+  </footer>
+</body>
+</html>

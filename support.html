@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Support | Daffodil University</title>
+  <meta name="description" content="Daffodil University FAQ and a new student checklist.">
+  <meta name="theme-color" content="#0b1f3c">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="Daffodil University home">
+        <img src="images/logo.svg" width="38" height="38" alt="">
+        <span>Daffodil University</span>
+      </a>
+      <div class="header-tools">
+        <button class="icon-btn" id="text-smaller" type="button" aria-label="Decrease text size">A&minus;</button>
+        <button class="icon-btn" id="text-bigger" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="support.html" aria-current="page">Student Support</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="container"><h1>Student support</h1><p>Answers to common questions and a checklist to get you ready for your first weeks.</p></div></section>
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="field"><label for="faq-search">Search the questions</label>
+          <input type="search" id="faq-search" placeholder="e.g. scholarship, timetable" autocomplete="off"></div>
+        <p class="results-count" id="faq-count" role="status" aria-live="polite"></p>
+        <div id="faq-list">
+      <details><summary>How do I apply?</summary><div><p>Complete the online application, upload your academic transcripts and ID, then submit before the closing date. Our admissions team will reply within five working days.</p></div></details>
+      <details><summary>What scholarships are available?</summary><div><p>Merit scholarships cover up to 25% of tuition for high-achieving applicants. Equity and regional scholarships are also available. Attend the Scholarships Information Night to learn more.</p></div></details>
+      <details><summary>Where do I find my timetable?</summary><div><p>Timetables are released two weeks before the semester starts. You will receive an email with a link to your personal timetable.</p></div></details>
+      <details><summary>How do I get help with my studies?</summary><div><p>Free academic skills workshops run weekly in the Library. You can also book a one-to-one session with a learning advisor.</p></div></details>
+      <details><summary>Is there support for students with a disability?</summary><div><p>Yes. The Access and Inclusion team arranges adjustments such as extra exam time, accessible materials and note-taking support. Contact them early so arrangements are ready for week 1.</p></div></details>
+      <details><summary>Can I study part-time?</summary><div><p>Most undergraduate and postgraduate courses can be studied part-time. Part-time study extends the length of the course proportionally.</p></div></details>
+      <details><summary>How do I get to campus?</summary><div><p>Daffodil train station is a two-minute walk from the Main Building. Bike racks and accessible parking are available on Harbour Road.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="checklist" aria-labelledby="check-title">
+      <div class="container">
+        <h2 id="check-title">New student checklist</h2>
+        <p>Tick each task as you finish it. Your progress is saved in this browser only.</p>
+        <p id="check-label" role="status" aria-live="polite"><strong></strong></p>
+        <progress id="check-progress" value="0" max="8" aria-labelledby="check-label"></progress>
+        <ul class="checklist" style="margin-top:1rem">
+        <li><label for="task0"><input type="checkbox" id="task0"> <span>Accept your offer and pay your enrolment fee</span></label></li>
+        <li><label for="task1"><input type="checkbox" id="task1"> <span>Activate your student email and password</span></label></li>
+        <li><label for="task2"><input type="checkbox" id="task2"> <span>Upload your photo for your student ID card</span></label></li>
+        <li><label for="task3"><input type="checkbox" id="task3"> <span>Enrol in your first-semester units</span></label></li>
+        <li><label for="task4"><input type="checkbox" id="task4"> <span>Download your timetable</span></label></li>
+        <li><label for="task5"><input type="checkbox" id="task5"> <span>Attend orientation day</span></label></li>
+        <li><label for="task6"><input type="checkbox" id="task6"> <span>Join a club or society</span></label></li>
+        <li><label for="task7"><input type="checkbox" id="task7"> <span>Book a library induction</span></label></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid cols-3">
+      <div>
+        <h2>Daffodil University</h2>
+        <p>1 Redfern, Daffodil NSW 2000<br>Phone: 1800 555 010<br>
+        <a href="mailto:info@Daffodil.example">info@Daffodil.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="courses.html">Find a course</a></li>
+          <li><a href="events.html">What's on</a></li>
+          <li><a href="support.html#faq">Frequently asked questions</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Accessibility</h2>
+        <p>This site supports keyboard navigation, screen readers, adjustable text size and a dark theme. Tell us about any barrier via the <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Daffodil University.</p>
+    </div>
+  </footer>
+</body>
+</html>

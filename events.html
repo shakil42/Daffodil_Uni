@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events | Daffodil University</title>
+  <meta name="description" content="Upcoming Daffodil University open days, information sessions, workshops and social events.">
+  <meta name="theme-color" content="#0b1f3c">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="Daffodil University home">
+        <img src="images/logo.svg" width="38" height="38" alt="">
+        <span>Daffodil University</span>
+      </a>
+      <div class="header-tools">
+        <button class="icon-btn" id="text-smaller" type="button" aria-label="Decrease text size">A&minus;</button>
+        <button class="icon-btn" id="text-bigger" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="support.html">Student Support</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="container"><h1>What's on</h1><p>Open days, information sessions, workshops and social events for the start of 2027.</p></div></section>
+    <section class="section" aria-labelledby="ev-title">
+      <div class="container">
+        <h2 id="ev-title">Filter events</h2>
+        <div class="btn-row" role="group" aria-label="Filter events by type">
+          <button class="btn dark" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="btn dark" type="button" data-filter="open-day" aria-pressed="false">Open days</button>
+          <button class="btn dark" type="button" data-filter="info" aria-pressed="false">Info sessions</button>
+          <button class="btn dark" type="button" data-filter="workshop" aria-pressed="false">Workshops</button>
+          <button class="btn dark" type="button" data-filter="social" aria-pressed="false">Social</button>
+        </div>
+        <p class="results-count" id="event-count" role="status" aria-live="polite" style="margin-top:1rem"></p>
+        <ul class="grid cols-2" id="event-list" style="list-style:none;padding:0;margin:0">
+          <li class="card" data-type="open-day"><span class="tag">Open day</span>
+            <h3>Undergraduate Open Day</h3><p><strong>Sat 20 Feb 2027</strong> &middot; Main Building, 9:00 am</p><p>Tour the campus, meet lecturers and talk to current students.</p>
+            <a class="btn dark" href="contact.html?topic=events">Ask about this event<span class="visually-hidden">: Undergraduate Open Day</span></a></li>
+          <li class="card" data-type="info"><span class="tag">Info session</span>
+            <h3>IT and Data Science Info Session</h3><p><strong>Wed 24 Feb 2027</strong> &middot; Online, 6:00 pm</p><p>Learn about pathways into technology careers.</p>
+            <a class="btn dark" href="contact.html?topic=events">Ask about this event<span class="visually-hidden">: IT and Data Science Info Session</span></a></li>
+          <li class="card" data-type="workshop"><span class="tag">Workshop</span>
+            <h3>Study Skills Workshop</h3><p><strong>Tue 2 Mar 2027</strong> &middot; Library Room 2, 12:00 pm</p><p>Note-taking, time management and referencing basics.</p>
+            <a class="btn dark" href="contact.html?topic=events">Ask about this event<span class="visually-hidden">: Study Skills Workshop</span></a></li>
+          <li class="card" data-type="social"><span class="tag">Social</span>
+            <h3>Welcome BBQ</h3><p><strong>Fri 5 Mar 2027</strong> &middot; Student Hub, 12:30 pm</p><p>Meet new friends over a free lunch on the lawn.</p>
+            <a class="btn dark" href="contact.html?topic=events">Ask about this event<span class="visually-hidden">: Welcome BBQ</span></a></li>
+          <li class="card" data-type="workshop"><span class="tag">Workshop</span>
+            <h3>Resume and LinkedIn Clinic</h3><p><strong>Thu 11 Mar 2027</strong> &middot; Careers Centre, 2:00 pm</p><p>Get one-to-one feedback from our careers team.</p>
+            <a class="btn dark" href="contact.html?topic=events">Ask about this event<span class="visually-hidden">: Resume and LinkedIn Clinic</span></a></li>
+          <li class="card" data-type="info"><span class="tag">Info session</span>
+            <h3>Scholarships Information Night</h3><p><strong>Mon 15 Mar 2027</strong> &middot; Online, 7:00 pm</p><p>Find out who can apply and how to prepare an application.</p>
+            <a class="btn dark" href="contact.html?topic=events">Ask about this event<span class="visually-hidden">: Scholarships Information Night</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid cols-3">
+      <div>
+        <h2>Daffodil University</h2>
+        <p>1 Redfern Road, Daffodil NSW 2000<br>Phone: 1800 555 010<br>
+        <a href="mailto:info@Daffodil.example">info@Daffodil.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="courses.html">Find a course</a></li>
+          <li><a href="events.html">What's on</a></li>
+          <li><a href="support.html#faq">Frequently asked questions</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Accessibility</h2>
+        <p>This site supports keyboard navigation, screen readers, adjustable text size and a dark theme. Tell us about any barrier via the <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Daffodil University.</p>
+    </div>
+  </footer>
+</body>
+</html>

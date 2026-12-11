@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Daffodil </title>
+  <meta name="description" content="Daffodil University information portal: courses, events, student support and campus information.">
+  <meta name="theme-color" content="#0b1f3c">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="Daffodil University home">
+        <img src="images/logo.svg" width="38" height="38" alt="">
+        <span>Daffodil University</span>
+      </a>
+      <div class="header-tools">
+        <button class="icon-btn" id="text-smaller" type="button" aria-label="Decrease text size">A&minus;</button>
+        <button class="icon-btn" id="text-bigger" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="support.html">Student Support</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="home-title">
+      <div class="container hero-grid">
+        <div>
+          <h1 id="home-title">Everything you need to know about studying at Daffodil</h1>
+          <p class="lead">Find your course, check upcoming events, get support and plan your first weeks, all in one place.</p>
+          <div class="btn-row">
+            <a class="btn" href="courses.html">Find a course</a>
+            <a class="btn secondary" href="support.html">New student checklist</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="images/campus.png" width="800" height="550" alt="Illustration of the Daffodil main building with its clock tower and green lawns.">
+        </div>
+      </div>
+
+      
+    </section>
+    <section class="section" aria-labelledby="quick-title">
+      <div class="container">
+        <div class="section-head"><h2 id="quick-title">Where would you like to start?</h2>
+       </div>
+        <ul class="grid cols-3" style="list-style:none;padding:0;margin:0">
+          <li class="card"><figure><img src="images/Courses.png" width="800" height="450" loading="lazy" alt="Image of Students."></figure>
+            <h3>Courses</h3><p>Search 10 diplomas, bachelor and master degrees by level and study area.</p>
+            <a href="courses.html">Browse courses<span class="visually-hidden"> at Daffodil</span></a></li>
+
+          <li class="card"><figure><img src="images/event.jpg" width="800" height="450" loading="lazy" alt="Illustration of the student hub at sunset."></figure>
+            <h3>Events</h3><p>Open days, info sessions, workshops and social events. Filter by type.</p>
+            <a href="events.html">See what's on<span class="visually-hidden"> this semester</span></a></li>
+          <li class="card"><figure><img src="images/student support.jpg" width="800" height="450" loading="lazy" alt="Illustration of the university library."></figure>
+            <h3>Student support</h3><p>Answers to common questions plus a checklist for your first weeks.</p>
+            <a href="support.html">Get support<span class="visually-hidden"> as a student</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt" aria-labelledby="facts-title">
+      <div class="container">
+        <h2 id="facts-title">Daffodil at a glance</h2>
+        <ul class="grid cols-4" style="list-style:none;padding:0;margin:0">
+          <li class="card stat"><strong>10</strong>courses to explore</li>
+          <li class="card stat"><strong>12,400</strong>students</li>
+          <li class="card stat"><strong>92%</strong>graduate employment</li>
+          <li class="card stat"><strong>4.6/5</strong>student experience</li>
+        </ul>
+        <p class="hint" style="margin-top:1rem">Figures are fictional and used for demonstration only.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="notice-title">
+      <div class="container">
+        <div class="notice"><h2 id="notice-title">Key dates</h2>
+          <p><strong>Semester 1 orientation:</strong> Monday 16 February 2027. <strong>Applications close:</strong> 15 January 2027. <a href="contact.html?topic=admissions">Ask our admissions team</a>.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid cols-3">
+      <div>
+        <h2>Daffodil University</h2>
+        <p>1 Refern, Daffodil NSW 2000<br>Phone: 1800 555 010<br>
+        <a href="mailto:info@Daffodil.example">info@Daffodil.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="courses.html">Find a course</a></li>
+          <li><a href="events.html">What's on</a></li>
+          <li><a href="support.html#faq">Frequently asked questions</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Accessibility</h2>
+        <p>This site supports keyboard navigation, screen readers, adjustable text size and a dark theme. Tell us about any barrier via the <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Daffodil University.</p>
+    </div>
+  </footer>
+</body>
+</html>

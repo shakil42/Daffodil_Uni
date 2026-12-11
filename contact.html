@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Daffodil University</title>
+  <meta name="description" content="Contact Daffodil University admissions and student services.">
+  <meta name="theme-color" content="#0b1f3c">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="Daffodil University home">
+        <img src="images/logo.svg" width="38" height="38" alt="">
+        <span>Daffodil University</span>
+      </a>
+      <div class="header-tools">
+        <button class="icon-btn" id="text-smaller" type="button" aria-label="Decrease text size">A&minus;</button>
+        <button class="icon-btn" id="text-bigger" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="support.html">Student Support</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="container"><h1>Contact us</h1><p>Questions about admissions, courses or student life? Send us a message and we will reply within two working days.</p></div></section>
+    <section class="section" aria-labelledby="form-title">
+      <div class="container split">
+        <form id="contact-form" novalidate aria-labelledby="form-title">
+          <h2 id="form-title">Send us an enquiry</h2>
+          <p class="hint">All fields are required unless marked optional.</p>
+          <div class="field"><label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error" required>
+            <p class="error-msg" id="name-error"></p></div>
+          <div class="field"><label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error" required>
+            <p class="error-msg" id="email-error"></p></div>
+          <div class="field"><label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="phone-error">
+            <p class="error-msg" id="phone-error"></p></div>
+          <div class="field"><label for="topic">Topic</label>
+            <select id="topic" name="topic" aria-describedby="topic-error" required>
+              <option value="">Choose a topic</option><option value="admissions">Admissions</option><option value="courses">Courses</option>
+              <option value="events">Events</option><option value="support">Student support</option><option value="other">Something else</option></select>
+            <p class="error-msg" id="topic-error"></p></div>
+          <div class="field"><label for="message">Message</label>
+            <textarea id="message" name="message" maxlength="500" aria-describedby="message-error msg-count" required></textarea>
+            <p class="hint" id="msg-count">0 / 500 characters</p>
+            <p class="error-msg" id="message-error"></p></div>
+          <button class="btn dark" type="submit">Send enquiry</button>
+          <div id="form-status" role="status" aria-live="polite"></div>
+        </form>
+        <aside aria-labelledby="other-title">
+          <h2 id="other-title">Other ways to reach us</h2>
+          <div class="card">
+            <p><strong>Phone:</strong> 1800 555 010<br>Mon to Fri, 8:30 am to 5:00 pm</p>
+            <p><strong>Email:</strong> <a href="mailto:info@Daffodil.example">info@Daffodil.example</a></p>
+            <p><strong>Visit:</strong> Student Hub, 1 Redfern, Daffodil NSW 2000</p>
+            <p><strong>Access and Inclusion:</strong> <a href="mailto:access@Daffodil.example">access@Daffodil.example</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid cols-3">
+      <div>
+        <h2>Daffodil University</h2>
+        <p>1 Redfern, Daffodil NSW 2000<br>Phone: 1800 555 010<br>
+        <a href="mailto:info@Daffodil.example">info@Daffodil.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="courses.html">Find a course</a></li>
+          <li><a href="events.html">What's on</a></li>
+          <li><a href="support.html#faq">Frequently asked questions</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Accessibility</h2>
+        <p>This site supports keyboard navigation, screen readers, adjustable text size and a dark theme. Tell us about any barrier via the <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Daffodil University..</p>
+    </div>
+  </footer>
+</body>
+</html>

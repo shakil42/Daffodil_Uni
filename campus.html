@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus | Daffodil University</title>
+  <meta name="description" content="Watch the Daffodil University campus video, view the campus map and explore facilities.">
+  <meta name="theme-color" content="#0b1f3c">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="Daffodil University home">
+        <img src="images/logo.svg" width="38" height="38" alt="">
+        <span>Daffodil University</span>
+      </a>
+      <div class="header-tools">
+        <button class="icon-btn" id="text-smaller" type="button" aria-label="Decrease text size">A&minus;</button>
+        <button class="icon-btn" id="text-bigger" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="support.html">Student Support</a></li>
+        <li><a href="campus.html" aria-current="page">Campus</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="container"><h1>Explore the campus</h1><p>Watch our welcome video, find your way around and see the facilities.</p></div></section>
+    <section class="section" aria-labelledby="vid-title">
+      <div class="container split">
+        <div class="video-wrap">
+          <h2 id="vid-title">Campus introduction video</h2>
+          <figure>
+            <video controls preload="metadata" poster="media/campus-intr.png" width="960" height="540" aria-describedby="vid-transcript">
+              <source src="media/Capmus-intro2.webm" type="video/webm">
+              <track kind="captions" src="media/captions.vtt" srclang="en" label="English" default>
+              Your browser does not support HTML video. Read the transcript below instead.
+            </video>
+            <figcaption>Walking in to the Campus.</figcaption>
+          </figure>
+          <details><summary>Video transcript</summary><div id="vid-transcript"><p>On screen: "Daffodil University", then "Learn. Connect. Belong." There is no spoken audio.</p></div></details>
+        </div>
+        <div class="map-box">
+          <h2>Campus map</h2>
+          <img src="images/campusmap.png" width="640" height="360" loading="lazy" alt="Campus map: the Main Building is in the centre, the Library to the north, Science Labs to the east, the Student Hub to the west and the train station to the south.">
+          <ul>
+            <li><strong>Library:</strong> open 8 am to 10 pm on weekdays.</li>
+            <li><strong>Science Labs:</strong> swipe access with your student card.</li>
+            <li><strong>Student Hub:</strong> food, clubs and student services.</li>
+            <li><strong>Train station:</strong> two-minute walk south.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section alt" aria-labelledby="fac-title">
+      <div class="container">
+        <h2 id="fac-title">Campus facilities</h2>
+        <ul class="grid cols-3" style="list-style:none;padding:0;margin:0">
+          <li class="card"><figure><img src="images/library.png" width="800" height="450" loading="lazy" alt="Image of the library."></figure><h3>Library</h3><p>Quiet floors, group study rooms and 24/7 online resources.</p></li>
+          <li class="card"><figure><img src="images/sciencelab.jpg" width="800" height="450" loading="lazy" alt="Image of the science labs."></figure><h3>Science Labs</h3><p>Computing, networking and biology labs with modern equipment.</p></li>
+          <li class="card"><figure><img src="images/studenthub.jpg" width="800" height="450" loading="lazy" alt="Image of the student hub."></figure><h3>Student Hub</h3><p>Cafe, clubs, counselling and the careers centre.</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid cols-3">
+      <div>
+        <h2>Daffodil University</h2>
+        <p>1 Redfern, Daffodil NSW 2000<br>Phone: 1800 555 010<br>
+        <a href="mailto:info@Daffodil.example">info@Daffodil.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="courses.html">Find a course</a></li>
+          <li><a href="events.html">What's on</a></li>
+          <li><a href="support.html#faq">Frequently asked questions</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Accessibility</h2>
+        <p>This site supports keyboard navigation, screen readers, adjustable text size and a dark theme. Tell us about any barrier via the <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Daffodil University.</p>
+    </div>
+  </footer>
+</body>
+</html>
